@@ -1,4 +1,4 @@
-# thegtmdirectory-com
+# The GTM Directory
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,115 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-thegtmdirectory-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://thegtmdirectory.com/
+The GTM Directory is an independent catalog of go‑to‑market tools. It lets operators browse, compare, and evaluate CRM, outbound, enrichment, and AI agent solutions. The site provides live pricing, tool details, and helps drop vendors that are dead, acquired, or no longer match the job. Updated for 2026, it aims to be a neutral, non‑pay‑to‑play resource for go‑to‑market strategy.
+
+**Areas:** Directory · GTM Tools · Pricing Data · API · MCP · Sales Enablement
+
+## The GTM Directory on APIs.io
+
+Everything profiled for The GTM Directory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thegtmdirectory-com/](https://apis.io/providers/thegtmdirectory-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [The GTM Directory Categories API](https://apis.io/apis/thegtmdirectory-com/thegtmdirectory-com-categories-api/) — The Categories API from The GTM Directory — 1 operation(s) for categories.
+- [The GTM Directory Prices API](https://apis.io/apis/thegtmdirectory-com/thegtmdirectory-com-prices-api/) — The Prices API from The GTM Directory — 1 operation(s) for prices.
+- [The GTM Directory Stats API](https://apis.io/apis/thegtmdirectory-com/thegtmdirectory-com-stats-api/) — The Stats API from The GTM Directory — 1 operation(s) for stats.
+- [The GTM Directory Tools API](https://apis.io/apis/thegtmdirectory-com/thegtmdirectory-com-tools-api/) — The Tools API from The GTM Directory — 4 operation(s) for tools.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [The GTM Directory Agentic Access](https://apis.io/agentic-access/thegtmdirectory-com/thegtmdirectory-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [The GTM Directory API Rules](https://apis.io/rules/thegtmdirectory-com/thegtmdirectory-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [The GTM Directory Domain Security](https://apis.io/security/thegtmdirectory-com/thegtmdirectory-com-domain-security/)
+- [The GTM Directory Vulnerability Disclosure](https://apis.io/security/thegtmdirectory-com/thegtmdirectory-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [The GTM Directory Plans Pricing](https://apis.io/plans/thegtmdirectory-com/thegtmdirectory-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://thegtmdirectory.com/)
+- [Documentation](https://thegtmdirectory.com/openapi.json)
+- [API reference](https://thegtmdirectory.com/llms.txt)
+- [Pricing](https://thegtmdirectory.com/data/pricing)
+- [Changelog](https://thegtmdirectory.com/models/changelog)
+- [Blog](https://thegtmdirectory.com/blog)
+- [Terms of service](https://thegtmdirectory.com/terms)
+- [Privacy policy](https://thegtmdirectory.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 42.1** — developing · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 39.6 |
+| Contract governance | 65.5 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 44.7 |
+
+**Agent readiness 26.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thegtmdirectory-com/](https://apis.io/providers/thegtmdirectory-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for The GTM Directory: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/thegtmdirectory-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
